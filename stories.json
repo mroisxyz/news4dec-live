@@ -1,0 +1,104 @@
+{
+  "edition": "Friday 4 December 2026",
+  "compiled": "06:00 UTC",
+  "stories": [
+    {
+      "id": "hormuz-mines",
+      "section": "lead",
+      "region": "Middle East",
+      "kicker": "Iran says · Strait of Hormuz",
+      "headline": "Hormuz: tankers hit mines",
+      "figure": "150 ships attacked this year",
+      "summary": "More commercial tankers struck naval mines in the Strait of Hormuz, Iran says. The UN chief says at least 150 ships have been attacked in Middle East waters this year.",
+      "attribution": "Claims attributed to Iran and to the UN chief."
+    },
+    {
+      "id": "italy-strike",
+      "section": "continent",
+      "region": "Europe",
+      "headline": "Italy stopped by national strike",
+      "figure": "24h",
+      "attribution": "Reported from Italian wire coverage of the national stoppage."
+    },
+    {
+      "id": "nepal-floods",
+      "section": "continent",
+      "region": "Asia",
+      "headline": "Nepal says flood toll 3,915",
+      "figure": "3,915",
+      "attribution": "Toll attributed to Nepalese authorities."
+    },
+    {
+      "id": "riyadh-missile",
+      "section": "continent",
+      "region": "Middle East",
+      "headline": "Riyadh missile downed, 4 hurt",
+      "figure": "4",
+      "attribution": "Saudi media say the missile was downed; four people were hurt."
+    },
+    {
+      "id": "horn-appeal",
+      "section": "continent",
+      "region": "Africa",
+      "headline": "UN seeks $2.8B for the Horn",
+      "figure": "$2.8B",
+      "attribution": "Appeal figure attributed to the United Nations."
+    },
+    {
+      "id": "eu-mercosur",
+      "section": "continent",
+      "region": "Americas",
+      "headline": "EU exports rise 27% as Mercosur meets",
+      "figure": "27%",
+      "attribution": "Export growth reported as the Mercosur talks convened."
+    },
+    {
+      "id": "nsw-logging",
+      "section": "continent",
+      "region": "Oceania",
+      "headline": "NSW plans to end native logging",
+      "figure": "1.56M HA",
+      "attribution": "Plan announced by the New South Wales government."
+    },
+    {
+      "id": "kim-china",
+      "section": "also",
+      "headline": "Kim Jong Un ends China visit",
+      "attribution": "Reported from wire coverage."
+    },
+    {
+      "id": "france-media",
+      "section": "also",
+      "headline": "France curbs Russian media",
+      "attribution": "Reported from wire coverage."
+    },
+    {
+      "id": "nobel-chair",
+      "section": "also",
+      "headline": "Norway to replace Nobel chair",
+      "attribution": "Reported from wire coverage."
+    },
+    {
+      "id": "nvidia-senate",
+      "section": "also",
+      "headline": "Nvidia CEO testifies in Senate",
+      "attribution": "Reported from wire coverage."
+    },
+    {
+      "id": "corum-quake",
+      "section": "also",
+      "headline": "M5.5 quake shakes Çorum, Turkey",
+      "attribution": "Magnitude as reported by seismic monitors."
+    },
+    {
+      "id": "gukesh-geneva",
+      "section": "also",
+      "headline": "Gukesh draws game seven in Geneva",
+      "attribution": "Result reported from the match in Geneva."
+    }
+  ],
+  "counts": {
+    "continents": 6,
+    "stories": 13
+  }
+}

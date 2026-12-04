@@ -1,0 +1,369 @@
+/* The World in One Day — 1024 x 1024 newspaper front page */
+
+:root {
+  --paper: #f4efe3;
+  --paper-card: #f8f3e7;
+  --ink: #1b2b44;
+  --red: #c0392b;
+  --blue: #2c6e8f;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 1024px;
+  height: 1024px;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background: var(--paper);
+}
+
+body {
+  color: var(--ink);
+  font-family: Georgia, "Times New Roman", serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  position: relative;
+  width: 1024px;
+  height: 1024px;
+  background: var(--paper);
+  overflow: hidden;
+}
+
+/* ---------- masthead ---------- */
+
+.top-rule {
+  position: absolute;
+  left: 36px;
+  right: 36px;
+  top: 30px;
+  height: 5px;
+  background: var(--ink);
+}
+
+.masthead {
+  position: absolute;
+  left: 36px;
+  right: 36px;
+  top: 42px;
+  height: 64px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 55px;
+  line-height: 64px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  text-align: center;
+  white-space: nowrap;
+  color: var(--ink);
+}
+
+.hairline {
+  position: absolute;
+  left: 36px;
+  right: 36px;
+  height: 1px;
+  background: var(--ink);
+}
+
+.hairline-one {
+  top: 108px;
+}
+
+.hairline-two {
+  top: 156px;
+}
+
+/* ---------- date bar ---------- */
+
+.datebar {
+  position: absolute;
+  left: 36px;
+  right: 36px;
+  top: 114px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.date {
+  flex: none;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 32px;
+  line-height: 40px;
+  font-weight: 900;
+  letter-spacing: -0.9px;
+  color: var(--ink);
+  white-space: nowrap;
+}
+
+.tagline {
+  flex: none;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 18.5px;
+  line-height: 40px;
+  font-weight: 800;
+  letter-spacing: 1.7px;
+  color: var(--red);
+  white-space: nowrap;
+}
+
+/* ---------- lead ---------- */
+
+.lead {
+  position: absolute;
+  left: 36px;
+  right: 36px;
+  top: 164px;
+  height: 270px;
+}
+
+.kicker {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 24px;
+  line-height: 28px;
+  font-weight: 800;
+  letter-spacing: 1.1px;
+  color: var(--red);
+}
+
+.lead-headline {
+  margin: 3px 0 0 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 54px;
+  line-height: 62px;
+  font-weight: 700;
+  letter-spacing: -0.9px;
+  color: var(--ink);
+  white-space: nowrap;
+}
+
+.lead-body {
+  position: relative;
+  margin-top: 8px;
+  height: 160px;
+}
+
+.dek {
+  margin: 0;
+  width: 552px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 25px;
+  line-height: 33.5px;
+  font-weight: 400;
+  color: #253650;
+}
+
+.lead-art {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 360px;
+  height: 156px;
+  margin: 0;
+  border: 2px solid var(--ink);
+  background: var(--paper);
+}
+
+.lead-art svg {
+  display: block;
+  width: 356px;
+  height: 152px;
+}
+
+/* ---------- ribbon ---------- */
+
+.ribbon {
+  position: absolute;
+  left: 36px;
+  right: 36px;
+  top: 442px;
+  height: 38px;
+  background: var(--ink);
+  color: var(--paper);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 24px;
+  line-height: 38px;
+  font-weight: 700;
+  letter-spacing: 5.2px;
+  text-align: center;
+  white-space: nowrap;
+}
+
+/* ---------- six-continent grid ---------- */
+
+.grid {
+  position: absolute;
+  left: 36px;
+  right: 36px;
+  top: 490px;
+  height: 384px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  gap: 8px;
+}
+
+.card {
+  position: relative;
+  background: var(--paper-card);
+  border: 2px solid var(--ink);
+  padding: 9px 11px;
+  overflow: hidden;
+}
+
+.region {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 31px;
+  line-height: 34px;
+  font-weight: 900;
+  letter-spacing: 0.3px;
+  color: var(--red);
+  white-space: nowrap;
+}
+
+.region .sq {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  flex: none;
+  background: var(--red);
+}
+
+.card-headline {
+  margin: 4px 0 0 0;
+  max-width: 286px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 21px;
+  line-height: 24px;
+  font-weight: 700;
+  letter-spacing: -0.15px;
+  color: var(--ink);
+}
+
+.figure {
+  position: absolute;
+  left: 11px;
+  bottom: 2px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 54px;
+  line-height: 58px;
+  font-weight: 900;
+  letter-spacing: -1.6px;
+  color: var(--ink);
+  white-space: nowrap;
+}
+
+.figure.wide {
+  font-size: 44px;
+  letter-spacing: -1.1px;
+}
+
+.glyph {
+  position: absolute;
+  right: 8px;
+  bottom: 8px;
+  width: 62px;
+  height: 62px;
+  color: var(--blue);
+}
+
+/* ---------- also today ---------- */
+
+.also {
+  position: absolute;
+  left: 36px;
+  right: 36px;
+  top: 880px;
+  height: 108px;
+}
+
+.also-rule {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 3px;
+  background: var(--ink);
+}
+
+.also-title {
+  position: absolute;
+  left: 0;
+  top: 6px;
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 23px;
+  line-height: 26px;
+  font-weight: 900;
+  letter-spacing: 2.3px;
+  color: var(--red);
+}
+
+.also-columns {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 35px;
+  display: flex;
+  gap: 10px;
+}
+
+.also-list {
+  width: 471px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.also-list li {
+  position: relative;
+  padding-left: 17px;
+  height: 23px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 22.5px;
+  line-height: 23px;
+  color: var(--ink);
+  white-space: nowrap;
+}
+
+.also-list li::before {
+  content: "";
+  position: absolute;
+  left: 1px;
+  top: 8px;
+  width: 7px;
+  height: 7px;
+  background: var(--blue);
+}
+
+/* ---------- footer ---------- */
+
+.footer {
+  position: absolute;
+  left: 36px;
+  right: 36px;
+  top: 992px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 17px;
+  line-height: 20px;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+  color: var(--blue);
+  white-space: nowrap;
+}
